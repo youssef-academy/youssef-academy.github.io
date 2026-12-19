@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 778 1175" width="778" height="1175">
+  <defs>
+    <pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0v26" fill="none" stroke="#C3161D" stroke-opacity=".28" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0807" stop-opacity="1"/>
+      <stop offset=".72" stop-color="#0B0807" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0B0807" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="150" y="300" width="478" height="600" fill="url(#g)" opacity=".9"/>
+
+  <!-- bracket frame -->
+  <g fill="none" stroke="#FFF4EC" stroke-opacity=".7" stroke-width="3">
+    <path d="M176 330h80M176 330v80"/>
+    <path d="M602 330h-80M602 330v80"/>
+    <path d="M176 870h80M176 870v-80"/>
+    <path d="M602 870h-80M602 870v-80"/>
+  </g>
+
+  <!-- shield -->
+  <g transform="translate(389 600) scale(1.12)">
+    <path d="M0 -210 150 -150v150c0 96-64 168-150 210-86-42-150-114-150-210v-150z"
+          fill="none" stroke="#FFF4EC" stroke-width="4" stroke-opacity=".9"/>
+    <path d="M0 -170 112 -124v124c0 74-48 130-112 164-64-34-112-90-112-164v-124z"
+          fill="#C3161D" fill-opacity=".16" stroke="#C3161D" stroke-width="2"/>
+    <!-- terminal prompt -->
+    <g fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="square">
+      <path d="M-46 -18 -16 12 -46 42"/>
+      <path d="M6 42h52"/>
+    </g>
+  </g>
+
+</svg>
